@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Build output
+dist/
+build/
+.next/
+
+# Development
+.DS_Store
+*.log
+*.swp
+*.swo
+*~
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.iml
+
+# Convex
+.convex/
