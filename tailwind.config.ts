@@ -1,15 +1,9 @@
-import type { Config } from 'tailwindcss'
-import defaultTheme from 'tailwindcss/defaultTheme'
-import animate from 'tailwindcss-animate'
-
-const config: Config = {
+/** @type {import('tailwindcss').Config} */
+export default {
   darkMode: 'class',
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
-      fontFamily: {
-        sans: ['Inter', ...defaultTheme.fontFamily.sans],
-      },
       colors: {
         border: 'hsl(var(--border))',
         input: 'hsl(var(--input))',
@@ -47,7 +41,4 @@ const config: Config = {
       },
     },
   },
-  plugins: [animate],
 }
-
-export default config
